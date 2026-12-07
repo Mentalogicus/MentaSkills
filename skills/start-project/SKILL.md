@@ -27,23 +27,19 @@ Read the repository before asking anything: `README.md`, `LICENSE`, `.gitignore`
 
 Done when you can name what the repository already holds and which step comes next.
 
-### 2. Platforms and language
-
-Ask, as one multi-choice question, which platforms the app targets: Web, iOS, Android, macOS, Windows, Linux, command line, other. Then ask once which language the documents are written in, recommending the language the user writes in. Code, file names and branch names are always in English. The templates are in English: write the documents in the chosen language.
-
-Then create the branch `documentation/start-project` from an up-to-date default branch (`git fetch` first). Every document below is committed on it, one commit per step.
-
-Done when the platform list and the document language are settled.
-
-### 3. The big picture
+### 2. The big picture
 
 Interview for the whole app at overview level: its purpose, its users, the features (one paragraph each), what version 1 does and what comes later, and the build order. Stay at overview level: a feature's details belong to its own specification, later.
 
+Near the end of this interview, ask as one multi-choice question which platforms the app targets (Web, iOS, Android, macOS, Windows, Linux, command line, other) and settle the high-level architecture. Then confirm which language the documents are written in, defaulting to the language the user writes in. Code, file names and branch names are always in English. The templates are in English: write the documents in the chosen language.
+
+Create the branch `documentation/start-project` from an up-to-date default branch (`git fetch` first if a remote exists). Every document below is committed on it, one commit per step.
+
 Write `documentation/design.md` from [templates/design.md](references/templates/design.md), and a short `documentation/index.md` explaining how the folder is organized (from [templates/index.md](references/templates/index.md)). Commit: `documentation: The big picture of <app>`.
 
-Done when every feature of version 1 has its paragraph and a place in the build order.
+Done when every feature of version 1 has its paragraph and a place in the build order, and the platforms and document language are settled.
 
-### 4. The first feature
+### 3. The first feature
 
 Take the first feature of the build order and interview it in full: what it does and does not do in version 1, its screens, its rules, its data, and its edge cases. Every question you can still ask is a design bug found before code; keep going until no branch of the feature is left assumed.
 
@@ -51,21 +47,23 @@ Write `documentation/specifications/<feature>.md` from [templates/specification.
 
 Done when a developer could draw every screen of the feature from the specification alone.
 
-### 5. Tooling
+### 4. Tooling
 
-Interview the tooling in this order, each topic one question:
+Interview the tooling in this order:
 
 1. **Shared topics**, once for the whole project: from [references/tooling-shared.md](references/tooling-shared.md), including the prototype tool.
-2. **Each platform**, from its checklist: [web](references/tooling-web.md), [iOS](references/tooling-ios.md), [Android](references/tooling-android.md). A platform with no checklist gets one you build the same way: the decisions a developer makes before writing its first line. A backend shared by several platforms is asked once.
+2. **Each platform**, from its checklist: [web](references/tooling-web.md), [iOS](references/tooling-ios.md), [Android](references/tooling-android.md). A macOS app adapts the iOS checklist. A platform with no checklist gets one you build the same way: the decisions a developer makes before writing its first line. A backend shared by several platforms is asked once.
 3. **House rules**, from [references/house-rules.md](references/house-rules.md).
+
+Skip topics that do not apply (for example, no backend means no database, sync or networking questions), and say why in `tools.md`. Ask high-leverage choices (backend, prototype tool, UI framework, architecture, storage, distribution, house rules) one question at a time; routine defaults with an obvious standard for the chosen stack (linter, formatter, unit test framework, string catalogs, version pinning) may be proposed together as one confirm-or-override question.
 
 Recommend answers from the project, the files already there, and current practice; check a tool's current stable version before recommending it rather than trusting memory.
 
 Write `documentation/specifications/tools.md` from [templates/tools.md](references/templates/tools.md), and one decision record per significant choice (the platforms, each main tool, the prototype tool) in `documentation/decisions/NNNN-<title>.md` from [templates/decision.md](references/templates/decision.md). Commit: `documentation: Tools of each platform, and the decisions behind them`.
 
-Done when every topic of every checklist has an answer in `tools.md`.
+Done when every topic of every checklist has an answer (or a reason it was skipped) in `tools.md`.
 
-### 6. The instruction files
+### 5. The instruction files
 
 Write, from their templates:
 
@@ -81,12 +79,12 @@ If the user dropped the house rule on branches and pull requests, fast-forward t
 
 Done when the pull request is open, or the user declined it.
 
-### 7. The backlog
+### 6. The backlog
 
 If the repository is on GitHub and `gh` works, show the remaining features and ask whether to create one issue per feature: its paragraph from `design.md`, a link to `documentation/design.md`, and the label `needs specification` (create the label if missing). Create nothing without a yes.
 
 Otherwise, say that the feature list in `design.md` is the backlog.
 
-### 8. Hand-off
+### 7. Hand-off
 
 Tell the user the project is ready and what comes next: in a new conversation, step 2 of the process, drawing the screens of the first feature in the prototype tool and reviewing them. This skill stops here.

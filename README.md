@@ -8,16 +8,15 @@ first, draw second, code last.
 Starts a new app or project **without writing any code**. Instead, the AI:
 
 1. reads the repository;
-2. asks which platforms the app targets (web, iOS, Android…);
-3. interviews you, **one question at a time**, about the big picture, and writes
-   `documentation/design.md`;
-4. interviews you in full about the first feature, and writes its specification;
-5. interviews you about the tools of each platform (UI framework, backend, database,
+2. interviews you, **one question at a time**, about the big picture (purpose, users,
+   features, platforms), and writes `documentation/design.md`;
+3. interviews you in full about the first feature, and writes its specification;
+4. interviews you about the tools of each platform (UI framework, backend, database,
    XcodeGen…), and writes `documentation/specifications/tools.md` and a decision record per
    choice;
-6. writes `AGENTS.md`, with `CLAUDE.md` and `GEMINI.md` importing it, so every AI that
+5. writes `AGENTS.md`, with `CLAUDE.md` and `GEMINI.md` importing it, so every AI that
    works on the project later follows the same process, then opens one pull request;
-7. offers to create a GitHub issue for each remaining feature.
+6. offers to create a GitHub issue for each remaining feature.
 
 Type `/start-project`, or just describe your app idea in a new repository: the AI offers to
 start the process.
@@ -77,6 +76,13 @@ gemini skills install https://github.com/Mentalogicus/MentaSkills.git --path ski
 ```
 
 Re-run to update.
+
+</details>
+
+<details>
+<summary><strong>Antigravity</strong></summary>
+
+Copy `skills/start-project` into `~/.gemini/config/skills/start-project` (all projects) or `.agents/skills/start-project` (one repository).
 
 </details>
 

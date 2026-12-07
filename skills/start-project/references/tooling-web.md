@@ -1,6 +1,6 @@
 # Tooling: web
 
-Topics to settle for a web app, one question each. They name the decision, never a fixed answer: recommend from the project and current practice.
+Topics to settle for a web app. They name the decision, never a fixed answer: recommend from the project and current practice. Ask high-leverage choices one question at a time; routine defaults may be proposed together as one confirm-or-override question. Skip topics that do not apply (such as Data from the server when there is no backend) and say why in `tools.md`.
 
 | Topic | What to settle |
 | --- | --- |
