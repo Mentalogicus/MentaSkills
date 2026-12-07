@@ -6,12 +6,13 @@ Decisions made once for the whole project, before any platform. Recommend an ans
 | --- | --- |
 | Repository layout | One repository for every part (a monorepo, with one folder per part: `server/`, `web/`, `ios/`…) or one repository per part |
 | Prototype tool | Where screens are drawn before they are built (process step 2). Recommend **plain HTML pages** in `documentation/prototype/`, one page per screen, no build step, phone screens in a phone-sized frame: cheap, any AI can write them, opened in any browser. Alternatives: Figma (needs an account and its MCP connection for an AI to draw), the platform's own previews (SwiftUI, Jetpack Compose, Storybook: closer to the app but already code) |
-| Backend | Whether the app needs a server at all, and if so, one server shared by every platform: language, framework, API style (REST with OpenAPI, GraphQL…), where its contract lives |
+| Backend | Whether the app needs a server at all, and if so, one server shared by every platform: language, framework, API style (REST with OpenAPI, GraphQL…), where its contract lives, and how it is tested |
 | Database | Which one, where it runs, how its schema changes (migrations) |
 | Authentication | Who signs in and how: none, username and password, a provider (Apple, Google, an identity service) |
 | Hosting | Where the server and the web app run: a home server, a cloud platform, a serverless host |
 | Version pinning | Where versions of runtimes and tools are pinned (for example `mise`, `asdf`, `.nvmrc`, `.python-version`) |
-| Checks | Which checks run (format, lint, type check, tests) and where: before the push, on continuous integration, or both |
+| Checks | Which checks run (format, lint, type check, tests, coverage) and where: locally via git hooks, on continuous integration, or both (the AI picks the hook mechanism; do not ask the user to choose between hook tools) |
+| Continuous integration | If checks run on CI: which provider (GitHub Actions, Xcode Cloud, GitLab CI…), when it runs (every pull request, default branch), whether passing CI gates merge, and any runner constraints (for example macOS runners for Apple platforms) |
 | Releases | How each part is versioned and shipped |
 
 Skip a topic that does not apply (no backend means no database question), and say why in `tools.md`.
