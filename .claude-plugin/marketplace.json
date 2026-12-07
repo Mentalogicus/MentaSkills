@@ -1,0 +1,17 @@
+{
+  "name": "mentaskills",
+  "owner": {
+    "name": "Mentalogicus",
+    "url": "https://github.com/Mentalogicus"
+  },
+  "description": "Mentalogicus's skills, as an installable plugin.",
+  "plugins": [
+    {
+      "name": "mentaskills",
+      "source": "./",
+      "description": "Skills that make an AI follow a software process: specify by interview, draw the screens, decide, then code.",
+      "category": "productivity",
+      "keywords": ["process", "specification", "project", "interview"]
+    }
+  ]
+}
