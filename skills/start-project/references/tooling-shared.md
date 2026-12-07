@@ -13,6 +13,7 @@ Decisions made once for the whole project, before any platform. Recommend an ans
 | Version pinning | Where versions of runtimes and tools are pinned (for example `mise`, `asdf`, `.nvmrc`, `.python-version`) |
 | Checks | Which checks run (format, lint, type check, tests, coverage) and where: locally via git hooks, on continuous integration, or both (the AI picks the hook mechanism; do not ask the user to choose between hook tools) |
 | Continuous integration | If checks run on CI: which provider (GitHub Actions, Xcode Cloud, GitLab CI…), when it runs (every pull request, default branch), whether passing CI gates merge, and any runner constraints (for example macOS runners for Apple platforms) |
+| Secret scanning | Whether CI (and optionally git hooks) scans the code for leaked secrets, passwords, API keys or other sensitive information and blocks CI if any appear (recommended when there is a backend, authentication or external services; the AI picks the scanner tool, and if enabled adds a no-secrets rule to `AGENTS.md`) |
 | Releases | How each part is versioned and shipped |
 
 Skip a topic that does not apply (no backend means no database question), and say why in `tools.md`.
