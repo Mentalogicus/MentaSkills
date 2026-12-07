@@ -9,7 +9,7 @@ the decisions behind them.
 | Section | What it holds |
 | --- | --- |
 | [Design](design.md) | Goals, users, platforms, architecture, features and build order |
-| [Specifications](specifications/) | One per feature, precise enough to draw screens and write code from; `tools.md` for the tools of each platform |
+| [Specifications](specifications/) | One per feature, precise enough to draw screens and write code from; `tools.md` for the tools of each platform; `design-system.md` for how every screen looks |
 | [Decisions](decisions/) | One record per significant choice: context, decision, consequences |
 <| [Prototype](prototype/) | The screens, drawn before they are built |>
 
