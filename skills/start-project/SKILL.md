@@ -55,7 +55,7 @@ Interview the tooling in this order:
 2. **Each platform**, from its checklist: [web](references/tooling-web.md), [iOS](references/tooling-ios.md), [Android](references/tooling-android.md). A macOS app adapts the iOS checklist. A platform with no checklist gets one you build the same way: the decisions a developer makes before writing its first line. A backend shared by several platforms is asked once.
 3. **House rules**, from [references/house-rules.md](references/house-rules.md).
 
-Skip topics that do not apply (for example, no backend means no database, sync or networking questions), and say why in `tools.md`. Ask high-leverage choices (backend, prototype tool, UI framework, architecture, storage, distribution, house rules) one question at a time; routine defaults with an obvious standard for the chosen stack (linter, formatter, unit test framework, string catalogs, version pinning) may be proposed together as one confirm-or-override question.
+Skip topics that do not apply (for example, no backend means no database, sync or networking questions), and say why in `tools.md`. Ask high-leverage choices (backend, prototype tool, CI, secret scanning, UI framework, architecture, storage, distribution, house rules) one question at a time; routine defaults with an obvious standard for the chosen stack (linter, formatter, unit test framework, string catalogs, version pinning) may be proposed together as one confirm-or-override question.
 
 Recommend answers from the project, the files already there, and current practice; check a tool's current stable version before recommending it rather than trusting memory.
 

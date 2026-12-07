@@ -22,9 +22,9 @@ however detailed, starts at step 1, never at code.
    the user and revise until the user approves them.
 3. **Decide.** Record each significant choice made on the way (a tool, an architecture
    change, a rule) as `documentation/decisions/NNNN-<title>.md`.
-4. **Code.** Build what the approved specification and screens describe, and only that. When
-   the code needs an answer the specification does not give, go back to step 1 for that
-   answer.
+4. **Code.** Build what the approved specification and screens describe, and only that, with
+   tests and all checks passing. When the code needs an answer the specification does not give,
+   go back to step 1 for that answer.
 
 A small fix that changes neither behaviour nor screens (a typo, a bug against the
 specification) goes straight to step 4.
