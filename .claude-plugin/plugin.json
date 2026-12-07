@@ -1,6 +1,6 @@
 {
   "name": "mentaskills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Skills that make an AI follow a software process: specify by interview, draw the screens, decide, then code.",
   "author": {
     "name": "Mentalogicus",

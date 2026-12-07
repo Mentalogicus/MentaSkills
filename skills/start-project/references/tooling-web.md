@@ -18,5 +18,4 @@ Topics to settle for a web app. They name the decision, never a fixed answer: re
 | Unit tests | Vitest, Jest, the framework's own |
 | End-to-end tests | Playwright, Cypress, none for now |
 | Lint and format | ESLint, Biome, Prettier, and their rules |
-| Accessibility | The level aimed at (for example WCAG 2.2 AA) and how it is checked |
 | Localization | One language or several, and the library |

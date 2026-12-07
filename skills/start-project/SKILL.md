@@ -5,7 +5,7 @@ description: Start a new app or software project with specifications and AI inst
 
 # Start a project
 
-Turn an app idea into the documents every later step is built from: the big picture, the first feature specified in full, the tooling of each platform, and the instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`) that hold every AI working on the project to the **specify, draw, decide, then code** process.
+Turn an app idea into the documents every later step is built from: the big picture, the first feature specified in full, the tooling of each platform, the design system, and the instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`) that hold every AI working on the project to the **specify, draw, decide, then code** process.
 
 This skill writes documents only. Its finish line is a reviewed pull request of documents and a first feature ready to be drawn; the app's code, scaffolding and prototype come later, in their own conversations, through the process it sets up.
 
@@ -63,7 +63,17 @@ Write `documentation/specifications/tools.md` from [templates/tools.md](referenc
 
 Done when every topic of every checklist has an answer (or a reason it was skipped) in `tools.md`.
 
-### 5. The instruction files
+### 5. Design
+
+Skip this step when the app has no screens (a command-line tool, a server only), and say so.
+
+Interview the look, then offer each design rule, from [references/design.md](references/design.md). Build the colour list from the user's main colour and show it for approval before writing it.
+
+Write `documentation/specifications/design-system.md` from [templates/design-system.md](references/templates/design-system.md), and a decision record for each deliberate departure from a platform's guidelines. Commit: `documentation: The design system`.
+
+Done when the look is settled, every rule of `design.md` is kept or dropped, and the colour list is approved.
+
+### 6. The instruction files
 
 Write, from their templates:
 
@@ -79,12 +89,12 @@ If the user dropped the house rule on branches and pull requests, fast-forward t
 
 Done when the pull request is open, or the user declined it.
 
-### 6. The backlog
+### 7. The backlog
 
 If the repository is on GitHub and `gh` works, show the remaining features and ask whether to create one issue per feature: its paragraph from `design.md`, a link to `documentation/design.md`, and the label `needs specification` (create the label if missing). Create nothing without a yes.
 
 Otherwise, say that the feature list in `design.md` is the backlog.
 
-### 7. Hand-off
+### 8. Hand-off
 
 Tell the user the project is ready and what comes next: in a new conversation, step 2 of the process, drawing the screens of the first feature in the prototype tool and reviewing them. This skill stops here.

@@ -8,6 +8,7 @@ and delete this comment. Write it in the chosen document language.
 <One paragraph: what the app is and for whom.> Platforms: <platforms>.
 
 Read `documentation/design.md` first. Tools and versions: `documentation/specifications/tools.md`.
+How screens look: `documentation/specifications/design-system.md`.
 
 ## The process
 
@@ -18,8 +19,9 @@ however detailed, starts at step 1, never at code.
    until no part of the feature is left assumed. Then write or update
    `documentation/specifications/<feature>.md`.
 2. **Draw.** Draw the new or changed screens in the prototype (<prototype tool and location,
-   for example: HTML pages in `documentation/prototype/`, one page per screen>). Show them to
-   the user and revise until the user approves them.
+   for example: HTML pages in `documentation/prototype/`, one page per screen>), following
+   `documentation/specifications/design-system.md`. Show them to the user and revise until
+   the user approves them.
 3. **Decide.** Record each significant choice made on the way (a tool, an architecture
    change, a rule) as `documentation/decisions/NNNN-<title>.md`.
 4. **Code.** Build what the approved specification and screens describe, and only that, with

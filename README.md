@@ -14,9 +14,13 @@ Starts a new app or project **without writing any code**. Instead, the AI:
 4. interviews you about the tools of each platform (UI framework, backend, database,
    XcodeGen…), and writes `documentation/specifications/tools.md` and a decision record per
    choice;
-5. writes `AGENTS.md`, with `CLAUDE.md` and `GEMINI.md` importing it, so every AI that
+5. interviews you about the design: the look (the feeling, the main colour, the font) and
+   the rules developers often forget (named styles, dark mode, readable text, red only for
+   problems, each platform's official guidelines, remembering where the user was), and
+   writes `documentation/specifications/design-system.md`;
+6. writes `AGENTS.md`, with `CLAUDE.md` and `GEMINI.md` importing it, so every AI that
    works on the project later follows the same process, then opens one pull request;
-6. offers to create a GitHub issue for each remaining feature.
+7. offers to create a GitHub issue for each remaining feature.
 
 Type `/start-project`, or just describe your app idea in a new repository: the AI offers to
 start the process.
