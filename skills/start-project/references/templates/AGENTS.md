@@ -1,6 +1,7 @@
 <!--
 Template for the project's AGENTS.md. Replace every <placeholder>, keep the Process section
 whole (adapting step 2 to the chosen prototype tool), list only the house rules the user kept,
+omit the references to `design-system.md` if step 3 (Design) was skipped (no screens),
 and delete this comment. Write it in the chosen document language.
 -->
 # <App name>: instructions for AI assistants
