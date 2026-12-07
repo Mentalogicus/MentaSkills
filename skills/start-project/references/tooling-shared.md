@@ -6,8 +6,9 @@ Decisions made once for the whole project, before any platform. Recommend an ans
 | --- | --- |
 | Repository layout | One repository for every part (a monorepo, with one folder per part: `server/`, `web/`, `ios/`…) or one repository per part |
 | Prototype tool | Where screens are drawn before they are built (process step 2). Recommend **plain HTML pages** in `documentation/prototype/`, one page per screen, no build step, phone screens in a phone-sized frame: cheap, any AI can write them, opened in any browser. Alternatives: Figma (needs an account and its MCP connection for an AI to draw), the platform's own previews (SwiftUI, Jetpack Compose, Storybook: closer to the app but already code) |
-| Backend | Whether the app needs a server at all, and if so, one server shared by every platform: language, framework, API style (REST with OpenAPI, GraphQL…), where its contract lives, and how it is tested |
+| Backend | Whether the app needs a server at all, and if so, one server shared by every platform: language, framework, API style (REST with OpenAPI, GraphQL…), where its contract lives |
 | Database | Which one, where it runs, how its schema changes (migrations) |
+| Backend tests | If there is a backend: testing depth — unit + API integration tests against a real test database (recommended), unit + API tests with a mocked or in-memory database, or unit tests only for version 1 (the AI picks the language's standard test framework, and includes contract checks when there is an API contract and auth/permission tests when there is authentication) |
 | Authentication | Who signs in and how: none, username and password, a provider (Apple, Google, an identity service) |
 | Hosting | Where the server and the web app run: a home server, a cloud platform, a serverless host |
 | Version pinning | Where versions of runtimes and tools are pinned (for example `mise`, `asdf`, `.nvmrc`, `.python-version`) |
