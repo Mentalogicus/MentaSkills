@@ -1,6 +1,6 @@
 # Tooling: shared topics
 
-Decisions made once for the whole project, before any platform. Each topic is one question; recommend an answer from what the repository already holds and from the platforms chosen.
+Decisions made once for the whole project, before any platform. Recommend an answer from what the repository already holds and from the platforms chosen. Ask high-leverage topics one question at a time; routine defaults may be proposed together as one confirm-or-override question.
 
 | Topic | What to settle |
 | --- | --- |

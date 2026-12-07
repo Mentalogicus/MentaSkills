@@ -1,7 +1,7 @@
 <!--
 Template for the project's AGENTS.md. Replace every <placeholder>, keep the Process section
 whole (adapting step 2 to the chosen prototype tool), list only the house rules the user kept,
-and delete this comment. Write it in the document language chosen in step 2.
+and delete this comment. Write it in the chosen document language.
 -->
 # <App name>: instructions for AI assistants
 
