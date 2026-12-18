@@ -1,5 +1,6 @@
 <!--
-Template for documentation/index.md. Replace every <placeholder> and delete this comment.
+Template for documentation/index.md. Replace every <placeholder>, omit `design-system.md`
+from the table if step 3 (Design) was skipped (no screens), and delete this comment.
 -->
 # <App name>: documentation
 

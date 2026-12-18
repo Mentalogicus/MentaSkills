@@ -10,14 +10,14 @@ Starts a new app or project **without writing any code**. Instead, the AI:
 1. reads the repository;
 2. interviews you, **one question at a time**, about the big picture (purpose, users,
    features, platforms), and writes `documentation/design.md`;
-3. interviews you in full about the first feature, and writes its specification;
-4. interviews you about the tools of each platform (UI framework, backend, database,
-   XcodeGen…), and writes `documentation/specifications/tools.md` and a decision record per
-   choice;
-5. interviews you about the design: the look (the feeling, the main colour, the font) and
+3. interviews you about the design: the look (the feeling, the main colour, the font) and
    the rules developers often forget (named styles, dark mode, readable text, red only for
    problems, each platform's official guidelines, remembering where the user was), and
    writes `documentation/specifications/design-system.md`;
+4. interviews you in full about the first feature, and writes its specification;
+5. interviews you about the tools of each platform (UI framework, backend, database,
+   XcodeGen…), and writes `documentation/specifications/tools.md` and a decision record per
+   choice;
 6. writes `AGENTS.md`, with `CLAUDE.md` and `GEMINI.md` importing it, so every AI that
    works on the project later follows the same process, then opens one pull request;
 7. offers to create a GitHub issue for each remaining feature.

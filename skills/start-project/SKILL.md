@@ -5,7 +5,7 @@ description: Start a new app or software project with specifications and AI inst
 
 # Start a project
 
-Turn an app idea into the documents every later step is built from: the big picture, the first feature specified in full, the tooling of each platform, the design system, and the instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`) that hold every AI working on the project to the **specify, draw, decide, then code** process.
+Turn an app idea into the documents every later step is built from: the big picture, the design system, the first feature specified in full, the tooling of each platform, and the instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`) that hold every AI working on the project to the **specify, draw, decide, then code** process.
 
 This skill writes documents only. Its finish line is a reviewed pull request of documents and a first feature ready to be drawn; the app's code, scaffolding and prototype come later, in their own conversations, through the process it sets up.
 
@@ -39,15 +39,25 @@ Write `documentation/design.md` from [templates/design.md](references/templates/
 
 Done when every feature of version 1 has its paragraph and a place in the build order, and the platforms and document language are settled.
 
-### 3. The first feature
+### 3. Design
 
-Take the first feature of the build order and interview it in full: what it does and does not do in version 1, its screens, its rules, its data, and its edge cases. Every question you can still ask is a design bug found before code; keep going until no branch of the feature is left assumed.
+Skip this step when the app has no screens (a command-line tool, a server only), and say so.
+
+Interview the look, then offer each design rule, from [references/design-system.md](references/design-system.md). Once the look, light/dark mode and readable-text rules are settled, build the colour list from the user's main colour and show it for approval before writing it.
+
+Write `documentation/specifications/design-system.md` from [templates/design-system.md](references/templates/design-system.md), and a decision record for each deliberate departure from a platform's guidelines. (If named styles were kept, where the list lives in code and prototype is filled in during step 5.) Commit: `documentation: The design system`.
+
+Done when the look is settled, every rule of `references/design-system.md` is kept or dropped, and the colour list is approved.
+
+### 4. The first feature
+
+Take the first feature of the build order and interview it in full: what it does and does not do in version 1, its screens (including what each screen remembers if that rule was kept in step 3), its rules, its data, and its edge cases. Every question you can still ask is a design bug found before code; keep going until no branch of the feature is left assumed.
 
 Write `documentation/specifications/<feature>.md` from [templates/specification.md](references/templates/specification.md). Commit: `documentation: <Feature>, specified`.
 
 Done when a developer could draw every screen of the feature from the specification alone.
 
-### 4. Tooling
+### 5. Tooling
 
 Interview the tooling in this order:
 
@@ -59,19 +69,9 @@ Skip topics that do not apply (for example, no backend means no database, sync o
 
 Recommend answers from the project, the files already there, and current practice; check a tool's current stable version before recommending it rather than trusting memory.
 
-Write `documentation/specifications/tools.md` from [templates/tools.md](references/templates/tools.md), and one decision record per significant choice (the platforms, each main tool, the prototype tool) in `documentation/decisions/NNNN-<title>.md` from [templates/decision.md](references/templates/decision.md). Commit: `documentation: Tools of each platform, and the decisions behind them`.
+Write `documentation/specifications/tools.md` from [templates/tools.md](references/templates/tools.md), and one decision record per significant choice (the platforms, each main tool, the prototype tool) in `documentation/decisions/NNNN-<title>.md` from [templates/decision.md](references/templates/decision.md). If named styles were kept in step 3, update `documentation/specifications/design-system.md` with where the token list lives in the chosen stack and prototype tool. Commit: `documentation: Tools of each platform, and the decisions behind them`.
 
 Done when every topic of every checklist has an answer (or a reason it was skipped) in `tools.md`.
-
-### 5. Design
-
-Skip this step when the app has no screens (a command-line tool, a server only), and say so.
-
-Interview the look, then offer each design rule, from [references/design.md](references/design.md). Build the colour list from the user's main colour and show it for approval before writing it.
-
-Write `documentation/specifications/design-system.md` from [templates/design-system.md](references/templates/design-system.md), and a decision record for each deliberate departure from a platform's guidelines. Commit: `documentation: The design system`.
-
-Done when the look is settled, every rule of `design.md` is kept or dropped, and the colour list is approved.
 
 ### 6. The instruction files
 
