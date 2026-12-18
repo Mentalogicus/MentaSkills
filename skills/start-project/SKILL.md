@@ -97,4 +97,4 @@ Otherwise, say that the feature list in `design.md` is the backlog.
 
 ### 8. Hand-off
 
-Tell the user the project is ready and what comes next: in a new conversation, step 2 of the process, drawing the screens of the first feature in the prototype tool and reviewing them. This skill stops here.
+Tell the user the project is ready and what comes next: in a new conversation, step 2 of the process, drawing the screens of the first feature in the prototype tool with the `design-ui` skill, and reviewing them. This skill stops here.

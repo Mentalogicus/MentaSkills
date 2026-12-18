@@ -1,13 +1,13 @@
 {
   "name": "mentaskills",
-  "version": "0.2.0",
-  "description": "Skills that make an AI follow a software process: specify by interview, draw the screens, decide, then code.",
+  "version": "0.3.0",
+  "description": "Skills that make an AI follow a software process: specify by interview, draw the screens, decide, then code; and design calm, focused screens.",
   "author": {
     "name": "Mentalogicus",
     "url": "https://github.com/Mentalogicus"
   },
   "repository": "https://github.com/Mentalogicus/MentaSkills",
   "license": "MIT",
-  "keywords": ["process", "specification", "project", "interview"],
-  "skills": ["./skills/start-project"]
+  "keywords": ["process", "specification", "project", "interview", "design", "ux"],
+  "skills": ["./skills/start-project", "./skills/design-ui"]
 }
