@@ -21,8 +21,11 @@ however detailed, starts at step 1, never at code.
    `documentation/specifications/<feature>.md`.
 2. **Draw.** Draw the new or changed screens in the prototype (<prototype tool and location,
    for example: HTML pages in `documentation/prototype/`, one page per screen>), following
-   `documentation/specifications/design-system.md`. Show them to the user and revise until
-   the user approves them.
+   `documentation/specifications/design-system.md`. Use the `design-ui` skill (from
+   [MentaSkills](https://github.com/Mentalogicus/MentaSkills)); without it, hold to its core:
+   give each screen one job and one primary action, tuck away or cut what does not serve that
+   job, then look at the rendered screen and remove again. Show the screens to the user, with
+   what was tucked away or cut, and revise until the user approves them.
 3. **Decide.** Record each significant choice made on the way (a tool, an architecture
    change, a rule) as `documentation/decisions/NNNN-<title>.md`.
 4. **Code.** Build what the approved specification and screens describe, and only that, with

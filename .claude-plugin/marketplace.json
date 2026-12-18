@@ -9,9 +9,9 @@
     {
       "name": "mentaskills",
       "source": "./",
-      "description": "Skills that make an AI follow a software process: specify by interview, draw the screens, decide, then code.",
+      "description": "Skills that make an AI follow a software process: specify by interview, draw the screens, decide, then code; and design calm, focused screens.",
       "category": "productivity",
-      "keywords": ["process", "specification", "project", "interview"]
+      "keywords": ["process", "specification", "project", "interview", "design", "ux"]
     }
   ]
 }
